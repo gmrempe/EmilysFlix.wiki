@@ -8,20 +8,20 @@ EmilysFlix, a Netflix clone, is an online SAAS video content streaming provider.
    * Users can use a demo login to try the site
    * Users can't use certain features without logging in (streaming content)
 
-### 3 Display Videos (03/29/2019) -2days
+### 3 Display Videos (03/29/2019) -2 days
    * Logged in users can see videos
    * Video content is displayed
    * Video content can be played
 
-### 4 Genres (03/30/2019) -1day
+### 4 Genres (03/30/2019) -1 day
    * Content can be filtered by genre
    * Content is displayed by genre
 
-### 5 Search (03/31/2019) -1day
+### 5 Search (03/31/2019) -1 day
    * Logged in users can use search bar
    * Users can search through content by title or genre
 
-### 6 MyList (04/02/2019) -2days
+### 6 MyList (04/02/2019) -2 days
    * Logged in users have MyList
    * Users have a list of recently watched content
    * Users have a list for content they want to watch
