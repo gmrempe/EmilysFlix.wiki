@@ -4,3 +4,4 @@ Welcome to the EmilysFlix wiki!
 [Sample State](./Sample-State)
 [Frontend routes and components](./Frontend-routes-and-components)
 [Backend](./Backend)
+[Gregs Fullstack](./Gregs-Fullstack)
