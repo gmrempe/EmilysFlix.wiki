@@ -1,2 +1,4 @@
 Welcome to the EmilysFlix wiki!
-[MVP List](./mvp_list)
+[MVP List](./MVP-List)
+[Frontend routes and components](./Frontend-routes-and-controllers)
+[Backend](./Backend)
