@@ -3,5 +3,5 @@ Welcome to the EmilysFlix wiki!
 [Schema](./Schema)
 [Sample State](./Sample-State)
 [Frontend routes and components](./Frontend-routes-and-components)
-[Backend](./Backend)
+[Backend routes](./Backend-routes)
 [Greg's Fullstack](./Gregs-Fullstack)
