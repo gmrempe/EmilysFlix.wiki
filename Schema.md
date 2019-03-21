@@ -1,4 +1,4 @@
-##Users
+## Users
 
 | Users           | Data Type | Details                   |
 | --------------- | --------- | ------------------------- |
@@ -15,7 +15,7 @@
 * index on username, unique: true
 * index on session_token, unique: true
 
-##Content
+## Content
 
 | Content     | Data Type | Details               |
 | ----------- | --------- | --------------------- |
@@ -28,7 +28,7 @@
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
-##MyList
+## MyList
 
 | MyList      | Data Type | Details                        |
 | ----------- | --------- | ------------------------------ |
@@ -43,7 +43,7 @@
 * content_id references content
 * user_id references user
 
-##Continue Watching
+## Continue Watching
 
 | Continue Watching | Data Type | Details                        |
 | ----------------- | --------- | ------------------------------ |
@@ -58,7 +58,7 @@
 * content_id references content
 * user_id references user
 
-##Genres
+## Genres
 
 | Genres      | Data Type | Details                        |
 | ----------- | --------- | ------------------------------ |
@@ -67,7 +67,7 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-##Content Genres
+## Content Genres
 
 | Content Genres | Data Type | Details                        |
 | -------------- | --------- | ------------------------------ |
@@ -82,7 +82,7 @@
 * index on genre_id, unique: true
 * index on content_id, unique: true
 
-##Likes
+## Likes
 
 | Likes      | Data Type | Details                        |
 | ---------- | --------- | ------------------------------ |
