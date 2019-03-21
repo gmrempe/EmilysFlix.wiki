@@ -26,5 +26,6 @@ EmilysFlix, a Netflix clone, is an online SAAS video content streaming provider.
 ### 6 Search (04/02/2019) -1 day
    * Logged in users can use search bar
    * Users can search through content by title or genre
+   * Search bar auto generates dropdown list of matches during search
 
 ### 7 Production ReadMe (04/03/2019) -0.5 days
