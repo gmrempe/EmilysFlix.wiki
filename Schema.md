@@ -22,9 +22,11 @@
 | id          | integer   | not null, primary key |
 | description | text      | not null              |
 | rating      | string    | not null              |
-| user_rating | integer   |                       |
+| user_rating | integer   | not null, default=0   |
 | year        | string    | not null              |
 | title       | string    | not null              |
+| creator     | string    | not null              |
+| length      | string    | not null              |
 | created_at  | datetime  | not null              |
 | updated_at  | datetime  | not null              |
 
@@ -46,6 +48,23 @@
 ## Continue Watching
 
 | Continue Watching | Data Type | Details                        |
+| ----------------- | --------- | ------------------------------ |
+| id                | integer   | not null, primary key          |
+| user_id           | integer   | not null, indexed, foreign key |
+| content_id        | integer   | not null, indexed, foreign key |
+| place_in_content  | string    | not null, indexed              |
+| created_at        | datetime  | not null                       |
+| updated_at        | datetime  | not null                       |
+
+* index on [user_id, content_id], unique: true
+* index on user_id, unique: true
+* index on place_in_content
+* content_id references content
+* user_id references user
+
+## Recently Watched
+
+| Recently Watched  | Data Type | Details                        |
 | ----------------- | --------- | ------------------------------ |
 | id                | integer   | not null, primary key          |
 | user_id           | integer   | not null, indexed, foreign key |
