@@ -3,14 +3,14 @@
 | Users           | Data Type | Details                   |
 | --------------- | --------- | ------------------------- |
 | id              | integer   | not null, primary key     |
-| username        | string    | not null                  |
+| phone_number    | integer   |                           |
 | email           | string    | not null, indexed, unique |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
 | created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
-* index on username, unique: true
+* index on email, unique: true
 * index on session_token, unique: true
 
 ## Videos
@@ -21,7 +21,7 @@
 | video_url   | string    | not null, indexed unique |
 | description | text      |                          |
 | rating      | string    |                          |
-| year        | string    |                          |
+| year        | integer   |                          |
 | title       | string    | not null                 |
 | creator     | string    |                          |
 | duration    | string    | not null                 |
@@ -33,18 +33,30 @@
 
 ## MyList
 
-| MyList      | Data Type | Details                        |
-| ----------- | --------- | ------------------------------ |
-| id          | integer   | not null, primary key          |
-| user_id     | integer   | not null, indexed, foreign key |
-| video_id    | integer   | not null, indexed, foreign key |
-| created_at  | datetime  | not null                       |
-| updated_at  | datetime  | not null                       |
+| MyList          | Data Type | Details                        |
+| --------------- | --------- | ------------------------------ |
+| id              | integer   | not null, primary key          |
+| user_id         | integer   | not null, indexed, foreign key |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
 
-* index on [user_id, video_id], unique: true
 * index on user_id, unique: true
-* video_id references video
-* user_id references user
+* user_id references User
+
+## Video MyList
+
+| Video MyList | Data Type | Details                        |
+| ------------ | --------- | ------------------------------ |
+| id           | integer   | not null, primary key          |
+| video_id     | integer   | not null, indexed, foreign key |
+| mylist_id    | integer   | not null, indexed, foreign key |
+| created_at   | datetime  | not null                       |
+| updated_at   | datetime  | not null                       |
+
+* index on video_id, unique: true
+* index on mylist_id
+* video_id references Video
+* mylist_id references MyList
 
 ## Genres
 
@@ -55,9 +67,9 @@
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
-## Content Genres
+## Video Genres
 
-| Content Genres | Data Type | Details                        |
+| Video Genres   | Data Type | Details                        |
 | -------------- | --------- | ------------------------------ |
 | id             | integer   | not null, primary key          |
 | genre_id       | integer   | not null, indexed, foreign key |
@@ -65,8 +77,8 @@
 | created_at     | datetime  | not null                       |
 | updated_at     | datetime  | not null                       |
 
-* genre_id references genres
-* video_id references video
+* genre_id references Genres
+* video_id references Video
 * index on genre_id, unique: true
 * index on video_id, unique: true
 
@@ -82,6 +94,6 @@
 
 * index on [user_id, video_id], unique: true
 * index on user_id, unique: true
-* video_id references content
-* user_id references user
+* video_id references Video
+* user_id references User
 
