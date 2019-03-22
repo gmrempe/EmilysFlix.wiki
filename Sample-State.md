@@ -52,6 +52,7 @@
     },
     errors: {
         login: ["Incorrect username/password combination"],
+        loggedin: ["You must be logged in the view this content"]
     },
     session: { currentUserId: 42 }
     }
