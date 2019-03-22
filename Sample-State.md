@@ -47,7 +47,8 @@
         },
     },
     ui: {
-        loading: true/false
+        loading: true/false,
+        loggedinModal: open/close
     },
     errors: {
         login: ["Incorrect username/password combination"],
