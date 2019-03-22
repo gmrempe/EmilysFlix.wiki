@@ -41,7 +41,7 @@
 | updated_at      | datetime  | not null                       |
 
 * index on user_id, unique: true
-* user_id references User
+* user_id references Users
 
 ## Video MyList
 
@@ -55,7 +55,7 @@
 
 * index on video_id, unique: true
 * index on mylist_id
-* video_id references Video
+* video_id references Videos
 * mylist_id references MyList
 
 ## Genres
@@ -78,7 +78,7 @@
 | updated_at     | datetime  | not null                       |
 
 * genre_id references Genres
-* video_id references Video
+* video_id references Videos
 * index on genre_id, unique: true
 * index on video_id, unique: true
 
@@ -94,6 +94,6 @@
 
 * index on [user_id, video_id], unique: true
 * index on user_id, unique: true
-* video_id references Video
-* user_id references User
+* video_id references Videos
+* user_id references Users
 
