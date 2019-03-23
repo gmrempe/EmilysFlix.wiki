@@ -115,7 +115,6 @@
 | updated_at | datetime  | not null                       |
 
 * index on [profile_id, video_id], unique: true
-* index on profile_id, unique: true
 * video_id references Videos
 * profile_id references Profile
 
