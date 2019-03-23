@@ -100,8 +100,7 @@
 
 * genre_id references Genres
 * video_id references Videos
-* index on genre_id, unique: true
-* index on video_id, unique: true
+* index on [video_id, genre_id], unique: true
 
 ## Likes
 
