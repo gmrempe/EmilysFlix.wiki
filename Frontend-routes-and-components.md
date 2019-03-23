@@ -37,6 +37,13 @@
  * /browse/my-list/:user-id
      * MyListIndex
        * MyListIndexItem
- * /browse?:video_id
+ * /browse?:video-id
      * VideoShow
- * /watch
+ * /watch/:video-id
+     * VideoShow
+ * /YourAccount/:user-id
+     * UserShow
+ * /email/:user-id
+     * EmailForm
+ * /profiles/manage/:user-id
+     * ProfilesForm
