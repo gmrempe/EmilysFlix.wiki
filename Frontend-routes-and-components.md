@@ -6,5 +6,37 @@
            * Footer
 
 ## Routes
- defined in App
+ Defined in App
 
+ * /
+   * Splash
+ * /login
+   * SessionForm
+ * /signup
+   * /planform
+     * planForm
+   * /registration
+     * Button to regform
+   * /regform
+     * SessionForm
+   * /payment
+     * /creditoption
+       * CreditForm
+     * /paypaloption
+       * Link to PayPal
+     * /giftoption
+       * GiftForm
+ * /browse
+     * VideoListIndex
+       * VideoListIndexItems
+         * VideoIndexItem
+ * /browse/genre/:listIndex-id
+     * VideoListIndex
+       * VideoListIndexItems
+         * VideoIndexItem
+ * /browse/my-list/:user-id
+     * MyListIndex
+       * MyListIndexItem
+ * /browse?:video_id
+     * VideoShow
+ * /watch
