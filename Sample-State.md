@@ -31,20 +31,25 @@
               genreIds: [],
             }
         },
-        users: {
-            11: {
-              id: 11,
+        user: {
+            42: {
+              id: 42,
               email: "janesmith@gmail.com",
-              likedVideoIds: [1,42,35], 
-              myListVideoIds: [42],
               profileIds: [7, 6], 
+            }
+        },
+        profiles: {
+            7: {
+              id: 7,
+              name: Jane,
+              likesVideoIds: [7,2,3], 
+              myListVideoIds: [84],
             },
-            25: {
-              id: 25,
-              email: "johnsmith@yahoo.com",
-              likedVideoIds: [], 
-              myListVideoIds: [],
-              profileIds: [1],  
+            6: {
+              id: 6,
+              name: littleJane,
+              likesVideoIds: [], 
+              myListVideoIds: [14, 32, 13, 65],
             }
         },
     },
