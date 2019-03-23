@@ -62,7 +62,7 @@
 | updated_at      | datetime  | not null                       |
 
 * index on profile_id, unique: true
-* profile_id references Profiles
+* profile_id references Profile
 
 ## Video MyList
 
