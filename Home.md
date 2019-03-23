@@ -4,4 +4,3 @@
 * ### [Sample State](./Sample-State)
 * ### [Frontend routes and components](./Frontend-routes-and-components)
 * ### [Backend routes](./Backend-routes)
-* ### Greg's Fullstack
