@@ -74,8 +74,7 @@
 | created_at   | datetime  | not null                       |
 | updated_at   | datetime  | not null                       |
 
-* index on video_id, unique: true
-* index on mylist_id
+* index on [mylist_id, video_id], unique: true
 * video_id references Videos
 * mylist_id references MyList
 
