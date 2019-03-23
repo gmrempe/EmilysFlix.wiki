@@ -13,6 +13,29 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
+## Profile
+
+| Profile         | Data Type | Details                        |
+| --------------- | --------- | ------------------------------ |
+| id              | integer   | not null, primary key          |
+| name            | string    | not null                       |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
+
+## User Profiles
+
+| User Profiles   | Data Type | Details                        |
+| --------------- | --------- | ------------------------------ |
+| id              | integer   | not null, primary key          |
+| user_id         | integer   | not null, indexed foreign key  |
+| profile_id      | integer   | not null, indexed foreign key  |
+| created_at      | datetime  | not null                       |
+| updated_at      | datetime  | not null                       |
+
+* user_id references Users
+* profile_id references Profiles
+* index on [user_url, profile_id] unique: true
+
 ## Videos
 
 | Videos      | Data Type | Details                  |
@@ -35,12 +58,12 @@
 | MyList          | Data Type | Details                        |
 | --------------- | --------- | ------------------------------ |
 | id              | integer   | not null, primary key          |
-| user_id         | integer   | not null, indexed, foreign key |
+| profile_id      | integer   | not null, indexed, foreign key |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-* index on user_id, unique: true
-* user_id references Users
+* index on profile_id, unique: true
+* profile_id references Profiles
 
 ## Video MyList
 
@@ -88,6 +111,7 @@
 | id         | integer   | not null, primary key          |
 | user_id    | integer   | not null, indexed, foreign key |
 | video_id   | integer   | not null, indexed, foreign key |
+| response   | boolean   | not null                       |
 | created_at | datetime  | not null                       |
 | updated_at | datetime  | not null                       |
 
