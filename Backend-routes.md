@@ -1,5 +1,5 @@
-models
+# HTML
 
-controllers
+* GET/ StaticPagesController#root
 
-views
+# API EndPoints
