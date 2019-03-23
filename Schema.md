@@ -108,14 +108,14 @@
 | Likes      | Data Type | Details                        |
 | ---------- | --------- | ------------------------------ |
 | id         | integer   | not null, primary key          |
-| user_id    | integer   | not null, indexed, foreign key |
+| profile_id | integer   | not null, indexed, foreign key |
 | video_id   | integer   | not null, indexed, foreign key |
 | response   | boolean   | not null                       |
 | created_at | datetime  | not null                       |
 | updated_at | datetime  | not null                       |
 
-* index on [user_id, video_id], unique: true
-* index on user_id, unique: true
+* index on [profile_id, video_id], unique: true
+* index on profile_id, unique: true
 * video_id references Videos
-* user_id references Users
+* profile_id references Profile
 
