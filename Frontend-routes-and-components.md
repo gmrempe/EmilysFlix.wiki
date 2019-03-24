@@ -25,6 +25,7 @@
      * /giftoption
        * GiftForm
  * /browse
+     * ProfileIndex
      * VideoListIndex
        * VideoListIndexItems
          * VideoIndexItem
