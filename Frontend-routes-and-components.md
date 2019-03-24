@@ -13,17 +13,17 @@
  * /login
    * SessionForm
  * /signup
-   * /planform
-     * planForm
+  _ * /planform_
+     _* planForm_
    * /registration
      * SessionForm
-   * /payment
-     * /creditoption
-       * CreditForm
-     * /paypaloption
-       * Link to PayPal
-     * /giftoption
-       * GiftForm
+_   * /payment_
+     _* /creditoption_
+       _* CreditForm_
+     _* /paypaloption_
+       _* Link to PayPal_
+     _* /giftoption_
+       _* GiftForm_
  * /browse
      * ProfileIndex
      * VideoListIndex
