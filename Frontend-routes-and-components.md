@@ -16,8 +16,6 @@
    * /planform
      * planForm
    * /registration
-     * Button to regform
-   * /regform
      * SessionForm
    * /payment
      * /creditoption
@@ -43,6 +41,8 @@
      * VideoShow
  * /YourAccount/:user-id
      * UserShow
+ * /YourAccount/password/:user-id
+     * PasswordForm
  * /email/:user-id
      * EmailForm
  * /profiles/manage/:user-id
