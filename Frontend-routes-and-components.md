@@ -41,7 +41,7 @@
      * VideoShow
  * /YourAccount/:user-id
      * UserShow
- * /YourAccount/password/:user-id
+ * /password/:user-id
      * PasswordForm
  * /email/:user-id
      * EmailForm
