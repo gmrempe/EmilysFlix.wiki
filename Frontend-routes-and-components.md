@@ -34,7 +34,7 @@
      * VideoListIndex
        * VideoListIndexItems
          * VideoIndexItem
- * /browse/my-list/:user-id
+ * /browse/my-list/:profile-id
      * MyListIndex
        * MyListIndexItem
  * /browse?:video-id
