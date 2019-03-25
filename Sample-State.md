@@ -55,7 +55,6 @@
     },
     ui: {
         loading: true/false,
-        loggedinModal: open/close
     },
     errors: {
         login: ["Incorrect username/password combination"],
