@@ -57,8 +57,8 @@
         loading: true/false,
     },
     errors: {
-        login: ["Incorrect username/password combination"],
-        loggedin: ["You must be logged in the view this content"]
+        login: ["Did not find account for username/password combination"],
+        loggedin: ["You must be logged in the view this page"]
     },
     session: { currentUserId: 42 }
     }
