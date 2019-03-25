@@ -35,21 +35,14 @@
             42: {
               id: 42,
               email: "janesmith@gmail.com",
-              profileIds: [7, 6], 
-            }
-        },
-        profiles: {
-            7: {
-              id: 7,
-              name: Jane,
               likesVideoIds: [7,2,3], 
               myListVideoIds: [84],
-            },
-            6: {
-              id: 6,
-              name: littleJane,
+            }
+            13: {
+              id: 13,
+              email: "johnsmith@gmail.com",
               likesVideoIds: [], 
-              myListVideoIds: [14, 32, 13, 65],
+              myListVideoIds: [],
             }
         },
     },
