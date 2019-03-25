@@ -39,7 +39,7 @@
 | updated_at      | datetime  | not null                       |
 
 * index on user_id, unique: true
-* user_id references User
+* user_id references Users
 
 ## Video MyList
 
