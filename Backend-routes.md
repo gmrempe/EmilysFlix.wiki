@@ -7,7 +7,6 @@
 ### Users
 * GET api/users      return user information
 * POST api/users      create user 
-* PATCH api/users/:user-id      update user information
 
 ### Session
 * POST api/session      log in user
