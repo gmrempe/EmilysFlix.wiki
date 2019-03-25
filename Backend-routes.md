@@ -21,8 +21,8 @@
 * GET api/video-genres/:video-id      return list of genres for a video
 
 ### MyList
-* POST api/user-profiles/:user-id/my-list      add video_id to MyList
-* DELETE api/user-profiles/:user-id/my-list      remove video_id from MyList
+* POST api/:user-id/my-list      add video_id to MyList
+* DELETE api/:user-id/my-list      remove video_id from MyList
 
 ### Likes
 * POST api/videos/:video-id/likes      like/dislike a video
