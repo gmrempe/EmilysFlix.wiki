@@ -21,16 +21,13 @@
      * VideoListIndex
        * VideoListIndexItems
          * VideoIndexItem
+         * VideoShow
  * /browse/genre/:listIndex-id
      * VideoListIndex
        * VideoListIndexItems
          * VideoIndexItem
- * /browse/my-list/:profile-id
+ * /browse/my-list
      * MyListIndex
        * MyListIndexItem
- * /browse?:video-id
-     * VideoShow
  * /watch/:video-id
      * VideoShow
- * /YourAccount/:user-id/edit
-     * UserForm
