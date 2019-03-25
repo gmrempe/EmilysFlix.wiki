@@ -12,29 +12,6 @@
 * index on email, unique: true
 * index on session_token, unique: true
 
-## Profile
-
-| Profile         | Data Type | Details                        |
-| --------------- | --------- | ------------------------------ |
-| id              | integer   | not null, primary key          |
-| name            | string    | not null                       |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
-
-## User Profiles
-
-| User Profiles   | Data Type | Details                        |
-| --------------- | --------- | ------------------------------ |
-| id              | integer   | not null, primary key          |
-| user_id         | integer   | not null, indexed foreign key  |
-| profile_id      | integer   | not null, indexed foreign key  |
-| created_at      | datetime  | not null                       |
-| updated_at      | datetime  | not null                       |
-
-* user_id references Users
-* profile_id references Profiles
-* index on [user_url, profile_id] unique: true
-
 ## Videos
 
 | Videos      | Data Type | Details                  |
@@ -57,12 +34,12 @@
 | MyList          | Data Type | Details                        |
 | --------------- | --------- | ------------------------------ |
 | id              | integer   | not null, primary key          |
-| profile_id      | integer   | not null, indexed, foreign key |
+| user_id         | integer   | not null, indexed, foreign key |
 | created_at      | datetime  | not null                       |
 | updated_at      | datetime  | not null                       |
 
-* index on profile_id, unique: true
-* profile_id references Profile
+* index on user_id, unique: true
+* user_id references User
 
 ## Video MyList
 
@@ -106,13 +83,13 @@
 | Likes      | Data Type | Details                        |
 | ---------- | --------- | ------------------------------ |
 | id         | integer   | not null, primary key          |
-| profile_id | integer   | not null, indexed, foreign key |
+| user_id    | integer   | not null, indexed, foreign key |
 | video_id   | integer   | not null, indexed, foreign key |
 | response   | boolean   | not null                       |
 | created_at | datetime  | not null                       |
 | updated_at | datetime  | not null                       |
 
-* index on [profile_id, video_id], unique: true
+* index on [user_id, video_id], unique: true
 * video_id references Videos
-* profile_id references Profile
+* profile_id references Users
 
