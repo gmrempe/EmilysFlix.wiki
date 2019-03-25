@@ -31,7 +31,7 @@
               genreIds: [],
             }
         },
-        user: {
+        users: {
             42: {
               id: 42,
               email: "janesmith@gmail.com",
