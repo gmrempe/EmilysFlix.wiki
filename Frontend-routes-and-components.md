@@ -17,7 +17,6 @@
    * /registration
      * SessionForm
  * /browse
-     * ProfileIndex
      * VideoListIndex
        * VideoListIndexItems
          * VideoIndexItem
@@ -26,6 +25,7 @@
      * VideoListIndex
        * VideoListIndexItems
          * VideoIndexItem
+         * VideoShow
  * /browse/my-list
      * MyListIndex
        * MyListIndexItem
