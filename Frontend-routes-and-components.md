@@ -8,7 +8,7 @@
 ## Routes
  Defined in App
 
- * /
+ * /#this-is-emilysflix
    * Splash
  * /login
    * SessionForm
