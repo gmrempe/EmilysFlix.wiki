@@ -20,7 +20,7 @@
 | video_url   | string    | not null, indexed unique |
 | description | text      |                          |
 | rating      | string    |                          |
-| year        | integer   |                          |
+| yr          | integer   |                          |
 | title       | string    | not null                 |
 | creator     | string    |                          |
 | image_url   | string    | not null                 |
