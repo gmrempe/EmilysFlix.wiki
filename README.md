@@ -58,6 +58,9 @@ React does not enable child components to pass props to parent components so ins
 SignIn form Errors
 ![sign up page](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2010.19.01%20AM.png)
 
+The browser checks form validations as the user types making for a seamless UX. Validations then run at the model and database levels if the user gets past the form validations with invalid entries. These validations are displayed inline as well.
+
+In order to display the form validations made by the browser inline I used css pseudo selectors. 
 
 
  ## RoadMap
