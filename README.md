@@ -7,8 +7,7 @@ Try [EmilysFLix](https://emilysflix.herokuapp.com/#/this-is-emilysflix) yourself
 ## Getting Started
 
   Create an account or log in as the demo user to access the site. 
-![sign up page](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2010.19.01%20AM.png)
-
+[Splash Page](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2010.15.50%20AM.png)
 
   Once you are logged in you can browse movies, search and enjoy viewing with a fullscreen experience.
 
@@ -53,7 +52,13 @@ React does not enable child components to pass props to parent components so ins
     }
 ```
 
- ## Search
+ ## SessionForm Errors
+  On login or signup the user is presented with errors as soon as they begin filling out the form. The errors are clear, simple and precise.
+
+SignIn form Errors
+![sign up page](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2010.19.01%20AM.png)
+
+
 
  ## RoadMap
    * Users will be able to add/remove movies from MyList
