@@ -64,7 +64,6 @@ To display the form validation while the user is typing is solved in a way simil
 ```javascript
 #password:invalid  ~ .form-password-message{
     display: inline;
-    margin: 3px 0px 3px 0px;
 }
 ```
 
