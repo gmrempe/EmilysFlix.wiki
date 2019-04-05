@@ -41,15 +41,17 @@ Rendered Video Show
 
 React does not enable child components to pass props to parent components so instead of having the child maintain state to trigger the video show, I made the parent component state track whether or not the video show component should render. This was accomplished by passing a function down to both child components as a prop.
 
-```    toggleVideoShowClick(video) {
-```        return (e) => {
-```            if (video) {
-```                return this.setState({video: video});
-```            } else {
-```                return this.setState({video: null});
-```            }
-```        }
-```    }
+```javascript
+    toggleVideoShowClick(video) {
+        return (e) => {
+            if (video) {
+                return this.setState({video: video});
+            } else {
+                return this.setState({video: null});
+            }
+        }
+    }
+```
 
  ## Search
 
