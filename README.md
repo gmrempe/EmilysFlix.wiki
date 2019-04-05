@@ -55,7 +55,7 @@ React does not enable child components to pass props to parent components so ins
  ## SessionForm Errors
   On login or signup the user is presented with errors as soon as they begin filling out the form. The errors are clear, simple and precise.
 
-SignIn form Errors
+SignIn Form Errors
 ![sign up page](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2010.19.01%20AM.png)
 
 The browser checks form validations as the user types making for a seamless UX. Validations then run at the model and database levels if the user gets past the form validations with invalid entries. These validations are displayed inline as well.
