@@ -39,7 +39,7 @@ Trigger Re-Render
 Rendered Video Show
  ![View of Rendered Component](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2011.08.32%20AM.png)
 
-React does not enable child components to pass props to parent components so instead of having the child maintain state to trigger the video show, I made the parent component state track whether or not the video show component should render. This was accomplished by passing a function down to both child components as a prop.
+React does not enable child components to pass props to parent components so instead of having the child maintain state to trigger the video show, I made the parent component state track whether or not the video show component will render. This is accomplished by passing a function down to both child components as a prop.
 
 ```javascript
     toggleVideoShowClick(video) {
