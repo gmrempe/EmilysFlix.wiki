@@ -7,7 +7,7 @@ Try [EmilysFLix](https://emilysflix.herokuapp.com/#/this-is-emilysflix) yourself
 ## Getting Started
 
   Create an account or log in as the demo user to access the site. 
-[Splash Page](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2010.15.50%20AM.png)
+![Splash Page](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2010.15.50%20AM.png)
 
   Once you are logged in you can browse movies, search and enjoy viewing with a fullscreen experience.
 
