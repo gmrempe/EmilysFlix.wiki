@@ -67,7 +67,7 @@ To display the form validation while the user is typing is solved in a way simil
     display: inline;
 }
 ```
-```javascript :invalid ``` when the browser returns invalid on the form validation in the password input, the password-message is displayed. The password-message is a sibling of the password input so we need a ~ to select it.
+```:invalid``` when the browser returns invalid on the form validation in the password input, the ```.form-password-message``` is displayed. The ```.form-password-message``` is a sibling of the password input so we need a ~ to select it.
 
 
  ## RoadMap
