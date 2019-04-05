@@ -16,6 +16,13 @@ Try [EmilysFLix](https://emilysflix.herokuapp.com/#/this-is-emilysflix) yourself
   
   Take advantage of the search bar to filter by title, genre or creator
 
-![Search Bar](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2010.35.59%20AM.png)
+  ![Search Bar](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2010.35.59%20AM.png)
 
-  
+
+
+ ## Technologies Used
+  * SQL
+  * Ruby on Rails
+  * React
+  * AWS S3
+
