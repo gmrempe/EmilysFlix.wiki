@@ -30,4 +30,14 @@ Try [EmilysFLix](https://emilysflix.herokuapp.com/#/this-is-emilysflix) yourself
   * HTML
   * CSS
 
+ ## Video Show
+  While browsing, a user may preview a movie by pressing the down chevron arrow. This triggers a re-render of the parent component which triggers a render of the video show component below the arrow button.
+[https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2011.04.28%20AM.png](Button for video show)
+ [https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2011.08.32%20AM.png](Rendered Video Show)
 
+ ## Search
+
+ ## RoadMap
+   * Users will be able to add/remove movies from MyList
+   * Users will be able to like/dislike movies
+   * User account will support multiple profiles
