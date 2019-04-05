@@ -60,7 +60,13 @@ SignIn form Errors
 
 The browser checks form validations as the user types making for a seamless UX. Validations then run at the model and database levels if the user gets past the form validations with invalid entries. These validations are displayed inline as well.
 
-In order to display the form validations made by the browser inline I used css pseudo selectors. 
+To display the form validation while the user is typing is solved in a way similar to Video Show above. However, this time I used css pseudo selectors to pass information between siblings.
+```javascript
+#password:invalid  ~ .form-password-message{
+    display: inline;
+    margin: 3px 0px 3px 0px;
+}
+```
 
 
  ## RoadMap
