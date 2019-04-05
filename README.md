@@ -35,7 +35,7 @@ Try [EmilysFLix](https://emilysflix.herokuapp.com/#/this-is-emilysflix) yourself
 
 ![Button to trigger sibling component render](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2011.04.28%20AM.png)
 
- ![View of Rendered Component}(https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2011.08.32%20AM.png)
+ ![View of Rendered Component](https://github.com/gmrempe/EmilysFlix/blob/master/app/assets/images/Screen%20Shot%202019-04-05%20at%2011.08.32%20AM.png)
 
  ## Search
 
