@@ -21,8 +21,13 @@ Try [EmilysFLix](https://emilysflix.herokuapp.com/#/this-is-emilysflix) yourself
 
 
  ## Technologies Used
-  * SQL
+  * PostgreSQL
   * Ruby on Rails
-  * React
   * AWS S3
+  * Javascript ES6
+  * React
+  * Redux
+  * HTML
+  * CSS
+
 
