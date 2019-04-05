@@ -7,4 +7,4 @@ Try [EmilysFLix](https://emilysflix.herokuapp.com/#/this-is-emilysflix) yourself
 ## Getting Started
 
   Create an account or log in as the demo user to access the site. 
-
+![sign up page](file:///Users/greg/Desktop/Screen%20Shot%202019-04-05%20at%2010.19.01%20AM.png)
