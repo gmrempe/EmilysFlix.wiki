@@ -91,5 +91,5 @@
 
 * index on [user_id, video_id], unique: true
 * video_id references Videos
-* profile_id references Users
+* user_id references Users
 
